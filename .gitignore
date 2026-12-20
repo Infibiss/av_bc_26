@@ -1,0 +1,5 @@
+data/
+runs/
+.work/
+task.txt
+__pycache__/
